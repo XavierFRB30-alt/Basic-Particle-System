@@ -1,14 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project 1</title>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Project 1</title>
+
+	<style>
+		#myCanvas
+	</style>
 </head>
-<body onload = "init()">
+
+<body onload="init()">
 	<script>
-		function init(){
+		function init() {
 			console.log("Hello, World!");
+			draw();
+		}
+		function draw() {
+			const myCanvas = document.getElementById("myCanvas");
+			const ctx = myCanvas.getContext("2d");
+			ctx.fillRect(20, 20, 150, 100);
 		}
 	</script>
 	<canvas id="myCanvas" width="300" height="200" style="border:1px solid gray;">
@@ -16,4 +28,5 @@
 	<p>"Frame count: 0"</p>
 	<p>"Rectangle count: 0"</p>
 </body>
+
 </html>
