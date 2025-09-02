@@ -12,7 +12,22 @@
 </head>
 
 <body onload="init()">
+	<canvas id="myCanvas" width="300" height="200" style="border:1px solid gray;">
+	</canvas>
+	<p>"Frame count: 0"</p>
+	<p>"Rectangle count: 0"</p>
+
 	<script>
+		#x
+		#y
+		#color
+		#velocity
+
+		class myRectangle = {
+			constructor(x, y, color, velocity)k
+				
+			}
+		};
 		function init() {
 			console.log("Hello, World!");
 			const myCanvas = document.getElementById("myCanvas");
@@ -24,11 +39,8 @@
 			ctx.fillRect(20, 20, 150, 100);
 			ctx.strokeRect(20, 20, 150, 100);
 		}
+		const myRectangle = new Rectangle(20, 20, "rgb 0, 255, 0");
 	</script>
-	<canvas id="myCanvas" width="300" height="200" style="border:1px solid gray;">
-	</canvas>
-	<p>"Frame count: 0"</p>
-	<p>"Rectangle count: 0"</p>
 </body>
 
 </html>
